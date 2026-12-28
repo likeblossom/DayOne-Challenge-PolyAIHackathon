@@ -1,0 +1,377 @@
+{
+  "schema_version": 3,
+  "form_id": "Delivery",
+  "title_string_resource": "dayone_4_title",
+  "sections": [
+    {
+      "id": "fields",
+      "label": "Delivery",
+      "fields": [
+        {
+          "id": "patient_name",
+          "type": "text",
+          "label": "Nom de la patiente",
+          "sql_type": "TEXT",
+          "table": "Delivery",
+          "column": "patient_name",
+          "required": false,
+          "capture_supported": true,
+          "capture_todo": "TODO(capture): no validated detector/checkbox crop; leave blank for manual review.",
+          "label_en": "Patient’s name"
+        },
+        {
+          "id": "delivery_setting",
+          "type": "single_choice",
+          "label": "Lieu d’accouchement",
+          "sql_type": "ENUM",
+          "table": "Delivery",
+          "column": "delivery_setting",
+          "required": false,
+          "capture_supported": true,
+          "options": [
+            {
+              "id": "SUPERVISED",
+              "label": "SUPERVISED"
+            },
+            {
+              "id": "HOME",
+              "label": "HOME"
+            }
+          ],
+          "label_en": "Delivery setting"
+        },
+        {
+          "id": "facility_type",
+          "type": "single_choice",
+          "label": "Type d’établissement",
+          "sql_type": "ENUM",
+          "table": "Delivery",
+          "column": "facility_type",
+          "required": false,
+          "capture_supported": true,
+          "options": [
+            {
+              "id": "BIRTH_CENTER",
+              "label": "BIRTH_CENTER"
+            },
+            {
+              "id": "MATERNITY_UNIT",
+              "label": "MATERNITY_UNIT"
+            },
+            {
+              "id": "PRIVATE_CLINIC",
+              "label": "PRIVATE_CLINIC"
+            },
+            {
+              "id": "OTHER",
+              "label": "OTHER"
+            }
+          ],
+          "label_en": "Facility type"
+        },
+        {
+          "id": "other_facility_type",
+          "type": "text",
+          "label": "Autre type d’établissement (préciser)",
+          "sql_type": "TEXT",
+          "table": "Delivery",
+          "column": "other_facility_type",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Other facility type (details)"
+        },
+        {
+          "id": "qualified_attendant_present",
+          "type": "boolean",
+          "label": "Présence d’un personnel qualifié",
+          "sql_type": "BOOLEAN",
+          "table": "Delivery",
+          "column": "qualified_attendant_present",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Qualified birth attendant present"
+        },
+        {
+          "id": "other_attendant",
+          "type": "text",
+          "label": "Autre personne ayant assisté à l’accouchement",
+          "sql_type": "TEXT",
+          "table": "Delivery",
+          "column": "other_attendant",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Other birth attendant"
+        },
+        {
+          "id": "delivery_date",
+          "type": "text",
+          "label": "Date d’accouchement",
+          "sql_type": "DATE",
+          "table": "Delivery",
+          "column": "delivery_date",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Delivery date"
+        },
+        {
+          "id": "delivery_mode",
+          "type": "single_choice",
+          "label": "Mode d’accouchement",
+          "sql_type": "ENUM",
+          "table": "Delivery",
+          "column": "delivery_mode",
+          "required": false,
+          "capture_supported": true,
+          "options": [
+            {
+              "id": "NON_INSTRUMENTAL_VAGINAL",
+              "label": "NON_INSTRUMENTAL_VAGINAL"
+            },
+            {
+              "id": "INSTRUMENTAL_VAGINAL",
+              "label": "INSTRUMENTAL_VAGINAL"
+            },
+            {
+              "id": "PLANNED_CESAREAN",
+              "label": "PLANNED_CESAREAN"
+            },
+            {
+              "id": "EMERGENCY_CESAREAN",
+              "label": "EMERGENCY_CESAREAN"
+            }
+          ],
+          "label_en": "Delivery mode"
+        },
+        {
+          "id": "instruments_forceps",
+          "type": "boolean",
+          "label": "Utilisation de forceps",
+          "sql_type": "BOOLEAN",
+          "table": "Delivery",
+          "column": "instruments_forceps",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Forceps used"
+        },
+        {
+          "id": "instruments_vacuum",
+          "type": "boolean",
+          "label": "Utilisation de ventouse",
+          "sql_type": "BOOLEAN",
+          "table": "Delivery",
+          "column": "instruments_vacuum",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Vacuum extractor used"
+        },
+        {
+          "id": "episiotomy",
+          "type": "boolean",
+          "label": "Épisiotomie",
+          "sql_type": "BOOLEAN",
+          "table": "Delivery",
+          "column": "episiotomy",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Episiotomy"
+        },
+        {
+          "id": "cesarean_indication",
+          "type": "text",
+          "label": "Indication de la césarienne",
+          "sql_type": "TEXT",
+          "table": "Delivery",
+          "column": "cesarean_indication",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Reason for cesarean"
+        },
+        {
+          "id": "complications_present",
+          "type": "boolean",
+          "label": "Présence de complications",
+          "sql_type": "BOOLEAN",
+          "table": "Delivery",
+          "column": "complications_present",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Complications present"
+        },
+        {
+          "id": "complication_timing_during_delivery",
+          "type": "boolean",
+          "label": "Complication pendant l’accouchement",
+          "sql_type": "BOOLEAN",
+          "table": "Delivery",
+          "column": "complication_timing_during_delivery",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Complication during delivery"
+        },
+        {
+          "id": "complication_timing_postpartum",
+          "type": "boolean",
+          "label": "Complication après l’accouchement",
+          "sql_type": "BOOLEAN",
+          "table": "Delivery",
+          "column": "complication_timing_postpartum",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Complication after delivery"
+        },
+        {
+          "id": "complication_types_preeclampsia",
+          "type": "boolean",
+          "label": "Complication : prééclampsie",
+          "sql_type": "BOOLEAN",
+          "table": "Delivery",
+          "column": "complication_types_preeclampsia",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Complication: preeclampsia"
+        },
+        {
+          "id": "complication_types_eclampsia",
+          "type": "boolean",
+          "label": "Complication : éclampsie",
+          "sql_type": "BOOLEAN",
+          "table": "Delivery",
+          "column": "complication_types_eclampsia",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Complication: eclampsia"
+        },
+        {
+          "id": "complication_types_hemorrhage",
+          "type": "boolean",
+          "label": "Complication : hémorragie",
+          "sql_type": "BOOLEAN",
+          "table": "Delivery",
+          "column": "complication_types_hemorrhage",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Complication: hemorrhage"
+        },
+        {
+          "id": "complication_types_infection",
+          "type": "boolean",
+          "label": "Complication : infection",
+          "sql_type": "BOOLEAN",
+          "table": "Delivery",
+          "column": "complication_types_infection",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Complication: infection"
+        },
+        {
+          "id": "complication_types_other",
+          "type": "boolean",
+          "label": "Complication : autre",
+          "sql_type": "BOOLEAN",
+          "table": "Delivery",
+          "column": "complication_types_other",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Complication: other"
+        },
+        {
+          "id": "other_complication",
+          "type": "text",
+          "label": "Autre complication (préciser)",
+          "sql_type": "TEXT",
+          "table": "Delivery",
+          "column": "other_complication",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Other complication (details)"
+        },
+        {
+          "id": "newborn_status",
+          "type": "single_choice",
+          "label": "État du nouveau-né",
+          "sql_type": "ENUM",
+          "table": "Delivery",
+          "column": "newborn_status",
+          "required": false,
+          "capture_supported": true,
+          "options": [
+            {
+              "id": "ALIVE",
+              "label": "ALIVE"
+            },
+            {
+              "id": "STILLBORN",
+              "label": "STILLBORN"
+            },
+            {
+              "id": "DIED_WITHIN_24_HOURS",
+              "label": "DIED_WITHIN_24_HOURS"
+            }
+          ],
+          "label_en": "Newborn’s status"
+        },
+        {
+          "id": "newborn_sex",
+          "type": "text",
+          "label": "Sexe du nouveau-né",
+          "sql_type": "TEXT",
+          "table": "Delivery",
+          "column": "newborn_sex",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Newborn’s sex"
+        },
+        {
+          "id": "birth_weight_g",
+          "type": "numeric",
+          "label": "Poids de naissance (g)",
+          "sql_type": "REAL",
+          "table": "Delivery",
+          "column": "birth_weight_g",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Birth weight (g)",
+          "input_hint": "",
+          "input_hint_en": ""
+        },
+        {
+          "id": "head_circumference_cm",
+          "type": "numeric",
+          "label": "Périmètre crânien (cm)",
+          "sql_type": "REAL",
+          "table": "Delivery",
+          "column": "head_circumference_cm",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Head circumference (cm)",
+          "input_hint": "",
+          "input_hint_en": ""
+        },
+        {
+          "id": "newborn_abnormality",
+          "type": "text",
+          "label": "Anomalie du nouveau-né",
+          "sql_type": "TEXT",
+          "table": "Delivery",
+          "column": "newborn_abnormality",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Newborn abnormality"
+        },
+        {
+          "id": "gestational_age_weeks",
+          "type": "numeric",
+          "label": "Âge gestationnel (semaines)",
+          "sql_type": "REAL",
+          "table": "Delivery",
+          "column": "gestational_age_weeks",
+          "required": false,
+          "capture_supported": true,
+          "label_en": "Gestational age (weeks)",
+          "input_hint": "",
+          "input_hint_en": ""
+        }
+      ]
+    }
+  ]
+}

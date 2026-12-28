@@ -1,0 +1,14 @@
+{
+  "classes": [
+    "RecordDetails",
+    "MotherHistory",
+    "Pregnancy",
+    "Delivery",
+    "MotherEarlyPP",
+    "NeonateEarlyPN",
+    "MotherLatePP",
+    "NeonateLatePN"
+  ],
+  "model": "models/dayone/forms.onnx",
+  "size": 320
+}

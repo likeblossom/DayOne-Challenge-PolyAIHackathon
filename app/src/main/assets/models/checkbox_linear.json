@@ -1,0 +1,9 @@
+{
+  "input_size": 32,
+  "threshold": 0.5,
+  "model": "models/checkbox_camera.onnx",
+  "output": "logit",
+  "color": "BGR",
+  "normalization": "x/127.5-1",
+  "provenance": "Labeled generated form crops plus procedural pen marks; no Drive testdata"
+}
